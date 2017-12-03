@@ -47,21 +47,24 @@ _Shorthand: GH = GitHub Issue, PR = GitHub PR, DBO = dev.bukkit.org Issue_
 * Specifying whether rewards are all or random one (GH#386)
 ### Lobby
 * Join/leave signs (GH#392, PR#385)
-### Waves
-* Stackable mobs (GH#227)
+### Waves / Timings
 * Sub-waves (GH#259)
 * Incrementing wave lengths (GH#261)
 * Clear wave(s) before next (GH#262)
 * For clearing wave before next, delay after clear (GH#334)
-* Spawn location changes (GH#260)
-* Allow external `/summon` (GH#275)
+### Waves / Boss & Mob Customization
+* Specified mob spawn locations (GH#260)
 * Boss-specific spawnpoints (GH#282)
 * Multiple bosses in a wave (GH#354)
+* Stackable mobs (GH#227)
 * Custom mobs (GH#351)
+* Allow external `/summon` (GH#275)
 * Boss Bar for bosses (GH#370)
+### Waves / Other
 * Multiple player spawns (GH#371)
 ### Other
 * Option for having players bring their own gear (GH#346)
+### Integration requests
 * PhatLoots integration (note from me: let them handle loot if enabled?) (GH#219)
 * Integration w/ MagicSpells (GH#347)
 * Integration w/ MythicMobs (GH#362)
