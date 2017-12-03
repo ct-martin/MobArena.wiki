@@ -1,7 +1,7 @@
 @ct-martin's notes on MobArena:
 
 # Issues
-_Shorthand: GH = GitHub Issue, PR = GitHub PR, DBO = dev.bukkit.org Issue_
+_Shorthand: GH = GitHub Issue, PR = GitHub PR, DBO = dev.bukkit.org Issue. A `/` indicates they are directly tied (such as cross-referenced), a `,` indicates they are the same thing but independent._
 
 ## Has PR
 * Prevent teleporting back into arena (GH#313/PR#330)
